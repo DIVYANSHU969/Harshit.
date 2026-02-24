@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reels Library</title>
+
+<style>
+body{font-family:Arial;background:#f2f2f2;padding:15px;}
+.box{background:white;padding:15px;margin:15px 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+.title{font-weight:bold;padding:8px;color:white;display:inline-block;border-radius:4px;}
+.red{background:#d32f2f;}
+.blue{background:#1976d2;}
+.green{background:#2e7d32;}
+.orange{background:#ef6c00;}
+.link{margin-top:8px;}
+.link a{color:#1976d2;font-weight:bold;text-decoration:none;}
+</style>
+</head>
+
+<body>
+
+<script>
+var pass = prompt("Enter Password");
+if(pass !== "9695"){
+alert("Wrong Password");
+location="about:blank";
+}
+</script>
+
+<h2>🔥 1,00,000+ Reels Collection</h2>
+
+<div class="box">
+<div class="title red">MARVELOUS AI REELS</div>
+<div class="link">Download Link <a href="https://drive.google.com/drive/folders/1vm7O3p9JiEqRV9p_xzmP9RIItVkDM66Z?usp=drive_link" target="_blank">Click</a></div>
+</div>
+
+<div class="box">
+<div class="title blue">USA THEME PAGE REELS</div>
+<div class="link">Download Link <a href="DRIVE_LINK_2" target="_blank">Click</a></div>
+</div>
+
+<div class="box">
+<div class="title green">2000+ HD CARS REELS</div>
+<div class="link">Download Link <a href="DRIVE_LINK_3" target="_blank">Click</a></div>
+</div>
+
+</body>
+</html>
